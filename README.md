@@ -136,7 +136,7 @@ terraluna-mcp/
 ### 2. Clone and Setup Environment
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/terraluna-mcp.git
+git clone https://github.com/harshitonkar/terraluna-mcp.git
 cd terraluna-mcp
 
 # Create and activate virtual environment
